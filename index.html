@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adama Olumo</title>
+<meta name="claude:search" content="A personal website for a civil engineering researcher in circular construction. A deep plum hero with an arched portrait and a rotating ring of words, a fieldwork photo strip, research themes, a career timeline, and a filterable project gallery of app screenshots that open in a viewer. Also a portfolio, academic homepage or personal profile.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal site for a researcher-builder: confident, warm, polished
+   IDEA a reclaimed-material yard turned gallery: things recovered, labelled and given a second life
+   PICTURE Adama's cut-out portrait on deep plum, circled by a slowly turning ring: reclaim, reuse, rebuild
+   COLOUR plum #23122e ground, coral #ff6a4d accent, sky #7cc7f2 support (from her striped dress), warm paper #f6f1ea sections
+   TYPE Familjen Grotesk 700 display, Inter text
+   LAYOUT laptop: name left, portrait right breaking the band's base; phone: name, portrait, buttons */
+:root{color-scheme:light dark;--plum:#23122e;--plum2:#341d42;--coral:#ff6a4d;--sky:#7cc7f2;--paper:light-dark(#f6f1ea,#17101c);--card:light-dark(#ffffff,#21182a);--ink:light-dark(#1d1422,#efe9f2);--mute:light-dark(#625868,#b3a8b9);--rule:light-dark(#e4dbd2,#352a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:14px}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:62ch;margin:0 0 30px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--plum) 88%,transparent);backdrop-filter:blur(10px);color:#f4eef7}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:12px max(5vw,16px)}
+nav .mark{font:700 20px/1 "Familjen Grotesk",sans-serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav .mark i{width:12px;height:12px;border-radius:50%;background:var(--coral);box-shadow:8px 0 0 var(--sky)}
+nav a.l{text-decoration:none;font-size:15px;padding:10px 0;opacity:.78;transition:opacity .2s}
+nav a.l:hover,nav a.l:focus-visible{opacity:1}
+</style>
+<nav><div class="wrap"><a class="mark" href="#top"><i></i>&nbsp; Adama Olumo</a><a class="l" href="#about">About</a><a class="l" href="#work">Projects</a><a class="l" href="#research">Research</a><a class="l" href="#journey">Journey</a><a class="l" href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:radial-gradient(120% 90% at 80% 20%,var(--plum2),var(--plum) 60%);color:#f4eef7;padding-bottom:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;align-items:end}
+.hero .txt{padding-bottom:clamp(48px,7vw,110px)}
+.hero .wrap{align-items:center}.hero .stage{margin-bottom:clamp(32px,5vw,72px)}
+.hero .hi{font-size:18px;color:var(--sky);margin:0 0 10px}
+.hero h1{font-size:clamp(56px,9vw,124px);line-height:.92}
+.hero h1 span{color:var(--coral)}
+.hero p.sub{font-size:clamp(17px,1.5vw,20px);color:#d6cbdc;max-width:34em;margin:24px 0 32px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.stage{position:relative;aspect-ratio:4/5;max-height:640px;justify-self:center;width:100%;max-width:520px}
+.ring{position:absolute;inset:0 -2% 30%;animation:spin 40s linear infinite}
+.ring text{fill:#f4eef7;opacity:.55;font:600 17px "Familjen Grotesk",sans-serif;letter-spacing:.32em}
+.disc{position:absolute;left:12%;right:12%;top:14%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8a6f,var(--coral) 55%,#c8442e)}
+.disc2{position:absolute;width:30%;aspect-ratio:1;border-radius:50%;background:var(--sky);right:3%;top:60%}
+.arch{position:absolute;left:13%;right:13%;top:12%;bottom:0;border-radius:999px 999px 0 0;overflow:hidden;background:var(--coral);box-shadow:0 0 0 10px #ff6a4d33,0 30px 60px #0007}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.facts{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:40px;padding-top:22px;border-top:1px solid #ffffff2a}
+.facts b{display:block;font:700 34px/1 "Familjen Grotesk",sans-serif;color:#fff}
+.facts span{font-size:14px;color:#c3b6ca}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}.stage{max-width:380px}}
+</style>
+<header class="hero band" id="top"><div class="wrap">
+  <div class="txt">
+    <p class="hi">Adama Olumo, Civil Engineer</p>
+    <h1>Helping buildings live <span>twice.</span></h1>
+    <p class="sub">Civil engineer and postdoctoral fellow at the University of Waterloo. I research how construction materials can be recovered and reused, and I build the digital tools that make it practical.</p>
+    <div class="btns"><a class="btn p" href="#work">See my projects →</a><a class="btn" href="#contact">Get in touch</a></div>
+    <div class="facts"><div><b>7</b><span>journal papers</span></div><div><b>5</b><span>conference papers</span></div><div><b>9</b><span>tools and prototypes</span></div><div><b>60+</b><span>schools reached</span></div></div>
+  </div>
+  <div class="stage" id="stage">
+    <div class="disc2"></div>
+    <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="cp" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs><text><textPath href="#cp">RECLAIM · REUSE · REBUILD · RECLAIM · REUSE · REBUILD ·</textPath></text></svg>
+    <div class="arch"><img src="img/headshot.webp" alt="Portrait of Adama Olumo" width="900" height="1080"></div>
+  </div>
+</div></header>
+
+<style>
+.tape{background:var(--coral);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:600 clamp(18px,2vw,24px) "Familjen Grotesk",sans-serif}
+.tape div{display:inline-block;animation:slide 38s linear infinite}
+.tape span{margin:0 22px}.tape span:nth-child(even){color:var(--plum)}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="tape" aria-hidden="true"><div id="tape"></div></div>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:start}
+.about p{margin:0 0 16px;max-width:62ch}
+.mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:clamp(90px,11vw,150px);gap:10px}
+.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:14px;background:var(--plum)}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.mosaic figure:hover img{transform:scale(1.07)}
+.mosaic figcaption{position:absolute;left:8px;bottom:8px;right:8px;font-size:13px;color:#fff;background:#23122ecc;padding:4px 10px;border-radius:999px;width:fit-content}
+.m1{grid-column:span 3;grid-row:span 2}.m2{grid-column:span 3;grid-row:span 1}.m3{grid-column:span 3}.m4{grid-column:span 6;grid-row:span 1}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="about"><div class="wrap">
+  <div>
+    <h2>From Building Sites to Data, and Back Again</h2>
+    <p>My research focuses on circular infrastructure: the reverse logistics of reclaimed building materials, digital tools for end-of-life resource management, multi-cycle life cycle assessment, and the planning of waste management infrastructure.</p>
+    <p>I trained in the United Kingdom, with a foundation year at Sheffield College, a BSc (Hons) in Civil Engineering from the University of Brighton and an MSc in Civil Engineering and Management from the University of Glasgow. I then spent two years as a QA/QC civil engineer at Vita Construction before returning to research at the University of Waterloo.</p>
+    <p>Today I lead NRC-funded work on dynamic material passports, mentor students and co-op researchers, and turn research questions into working software. I hold the PMP certification and care deeply about building a positive, inclusive learning environment for future engineers.</p>
+  </div>
+  <div class="mosaic">
+    <figure class="m1"><img src="img/scanner.webp" alt="Handheld 3D scanner held up inside a timber-framed building" loading="lazy"><figcaption>3D scanning reclaimed timber</figcaption></figure>
+    <figure class="m2"><img src="img/lumber.webp" alt="Reclaimed lumber boards stacked in a barn" loading="lazy"><figcaption>Reclaimed lumber yard</figcaption></figure>
+    <figure class="m3"><img src="img/upv.webp" alt="Ultrasonic pulse velocity test on a concrete cube" loading="lazy" style="object-position:50% 70%"><figcaption>Ultrasonic pulse velocity testing</figcaption></figure>
+    <figure class="m4"><img src="img/stoneyard.webp" alt="Pallets of salvaged stone in an outdoor yard" loading="lazy" style="object-position:50% 60%"><figcaption>Salvaged stone, ready for a second life</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+.work{background:var(--plum);color:#f4eef7}
+.work .lede{color:#c9bccf}
+.feat{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:0;border-radius:22px;overflow:hidden;background:#0d1224;margin-bottom:40px;border:1px solid #ffffff1f}
+.feat .shot{border-radius:0;min-height:320px}
+.feat .shot img{height:100%;object-fit:cover;object-position:50% 40%}
+.feat .body{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:14px;justify-content:center}
+.feat .tag{color:var(--sky)}
+.feat h3{font-size:clamp(28px,3vw,38px)}
+.feat p{margin:0;color:#c9cfe3}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.chips button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #ffffff40;background:transparent;color:#f4eef7;cursor:pointer;transition:background .2s}
+.chips button[aria-pressed=true]{background:#f4eef7;color:var(--plum);border-color:#f4eef7}
+.chips button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.chips b{font-weight:600;opacity:.6;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:#2d1a39;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #ffffff14;transition:transform .25s,box-shadow .25s;cursor:pointer;text-align:left;color:inherit;font:inherit;padding:0}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #0006}
+.card:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.shot{position:relative;background:#120a18;border-radius:0}
+.shot .bar{display:flex;gap:6px;padding:9px 12px;background:#ffffff12}
+.shot .bar i{width:9px;height:9px;border-radius:50%;background:#ffffff40}.shot .bar i:first-child{background:var(--coral)}
+.card .shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .5s}
+.card:hover .shot img{transform:scale(1.03)}
+.card .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:23px}
+.card p{margin:0;font-size:15px;color:#cbbfd1}
+.badge{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px}
+.b-live{background:#ff6a4d26;color:#ffb3a3}.b-proto{background:#7cc7f226;color:#b5e2fb}.b-partner{background:#ffffff1a;color:#dcd2e2}
+.card .k{font-size:13.5px;color:#a796ae;margin-top:auto;padding-top:6px}
+.ph{display:grid;place-items:center;aspect-ratio:16/10;background:repeating-linear-gradient(135deg,#341d42 0 14px,#2d1a39 14px 28px);color:#cbbfd1;font-size:14px;padding:20px;text-align:center}
+</style>
+<section class="work band" id="work"><div class="wrap">
+  <h2>Selected Projects</h2>
+  <p class="lede">Most of these tools tackle one problem: knowing where construction materials go, and how to keep them out of landfill. Some are live and others are prototypes. Select any card for a closer look.</p>
+  <article class="feat">
+    <div class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="img/knowledge.webp" alt="Circular Knowledge Tree: a dark interactive graph of circular economy concepts"></div>
+    <div class="body"><span class="tag">Featured · interactive prototype</span><h3>Circular Knowledge Tree</h3><p>An interactive knowledge graph of circular economy concepts, from material passports and urban mining to design for disassembly and embodied carbon. Concepts are coloured by discipline, linked to related ideas, and open into short explanations.</p><div class="btns"><a class="btn p" href="https://circular-knowledge-tree.replit.app" target="_blank" rel="noopener">Explore the live graph ↗</a></div></div>
+  </article>
+  <div class="chips" role="group" aria-label="Filter projects" id="chips"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.res .grid2{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px)}
+.tabs{display:flex;flex-direction:column;gap:6px}
+.tabs button{all:unset;cursor:pointer;padding:14px 18px;border-radius:12px;font:600 18px "Familjen Grotesk",sans-serif;display:flex;justify-content:space-between;align-items:center;transition:background .2s}
+.tabs button:hover{background:var(--rule)}
+.tabs button[aria-selected=true]{background:var(--plum);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--coral)}
+.panel{background:var(--card);border-radius:20px;padding:clamp(22px,3vw,36px);border:1px solid var(--rule);min-height:100%}
+.panel h3{font-size:clamp(26px,2.8vw,34px);margin-bottom:12px}
+.panel p{margin:0 0 16px;color:var(--mute)}
+.panel ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.panel li{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--rule)}
+.paper{margin-top:28px;padding:20px 22px;border-radius:16px;background:var(--card);border:1px solid var(--rule);display:flex;gap:16px;align-items:center}
+.paper b{display:block}.paper small{color:var(--mute)}
+.paper .dot{flex:none;width:44px;height:44px;border-radius:50%;background:var(--coral);display:grid;place-items:center;color:#fff;font-weight:700}
+@media(max-width:820px){.res .grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="res band" id="research"><div class="wrap">
+  <h2>Research themes</h2>
+  <p class="lede">Over five years of research across digital construction, materials testing and circular economy, with collaborators in academia, industry and government.</p>
+  <div class="grid2">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+  </div>
+  <div class="paper"><span class="dot">✓</span><div><small>Recently accepted · Journal of Sustainability</small><b>Diagnosing Variability in Building Life Cycle Assessment for Sustainable Decision-Making: A Tool–Method–Data Framework</b></div></div>
+</div></section>
+
+<style>
+.jour{background:var(--card)}
+.tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:0;position:relative}
+.tl li{padding:26px 18px 0 0;position:relative;border-top:2px solid var(--rule)}
+.tl li::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--coral)}
+.tl li.now::before{background:var(--coral)}
+.tl b{display:block;font:700 19px/1.2 "Familjen Grotesk",sans-serif;margin-bottom:4px}
+.tl span{font-size:14.5px;color:var(--mute)}
+.kit{margin-top:44px;display:flex;flex-wrap:wrap;gap:10px}
+.kit span{padding:8px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--rule);font-size:14.5px}
+.kit span.h{background:var(--plum);color:#fff;border-color:var(--plum)}
+</style>
+<section class="jour band" id="journey"><div class="wrap">
+  <h2>Journey</h2>
+  <p class="lede">From the laboratory bench and the construction site to research leadership.</p>
+  <ol class="tl">
+    <li><b>Sheffield College</b><span>Foundation year, United Kingdom</span></li>
+    <li><b>University of Brighton</b><span>BSc (Hons) Civil Engineering</span></li>
+    <li><b>University of Glasgow</b><span>MSc Civil Engineering and Management</span></li>
+    <li><b>Vita Construction</b><span>QA/QC Civil Engineer, two years</span></li>
+    <li><b>University of Waterloo</b><span>PhD, Civil and Environmental Engineering</span></li>
+    <li><b>National Research Council of Canada</b><span>Research collaboration</span></li>
+    <li class="now"><b>University of Waterloo</b><span>Postdoctoral Fellow, leading dynamic material passport research</span></li>
+  </ol>
+  <div class="kit" id="kit"></div>
+</div></section>
+
+<style>
+.cta{background:var(--coral);color:#fff;position:relative;overflow:hidden}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.cta h2{font-size:clamp(40px,6vw,76px);line-height:.95}
+.cta p{max-width:46ch;margin:18px 0 0;color:#fff2ee}
+.links{display:flex;flex-direction:column;gap:10px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-radius:14px;background:#ffffff22;text-decoration:none;font-weight:600;transition:background .2s}
+.links a:hover{background:#ffffff38}
+.links small{opacity:.8;font-weight:400}
+footer{background:var(--plum);color:#c3b6ca;font-size:14px;padding:22px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:760px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="cta band" id="contact"><div class="wrap">
+  <div><h2>Building the Next Cycle Together</h2><p>I welcome conversations with industry partners, public agencies and researchers working on circular construction, digital construction and material reuse.</p></div>
+  <div class="links">
+    <a href="https://www.linkedin.com/in/adama-olumo" target="_blank" rel="noopener">LinkedIn <small>linkedin.com/in/adama-olumo ↗</small></a>
+    <a href="https://uwaterloo.ca/civil-environmental-engineering/" target="_blank" rel="noopener">University of Waterloo <small>Civil and Environmental Engineering ↗</small></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Adama Olumo</span><span>Waterloo, Ontario, Canada</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;border-radius:20px;max-width:min(1000px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 30px 80px #0008}
+dialog::backdrop{background:#120a18cc;backdrop-filter:blur(4px)}
+dialog .shot img{width:100%;max-height:62vh;object-fit:contain;background:#120a18}
+dialog .body{padding:22px 26px 26px;display:grid;gap:10px}
+dialog h3{font-size:30px}
+dialog p{margin:0;color:var(--mute)}
+dialog .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:22px;cursor:pointer}
+dialog .x:focus-visible{outline:3px solid var(--coral)}
+dialog .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+dialog .nav{display:flex;gap:8px}
+dialog .nav button{min-width:44px;min-height:44px;border-radius:50%;border:1.5px solid var(--rule);background:transparent;color:var(--ink);font-size:18px;cursor:pointer}
+dialog .btn{color:var(--ink)}
+dialog .btn.p{color:#fff}
+</style>
+<dialog id="dlg" aria-label="Project details"><div style="position:relative"><div class="shot"><div class="bar"><i></i><i></i><i></i></div><div id="dimg"></div></div><button class="x" id="dx" aria-label="Close">×</button></div><div class="body"><span id="dbadge"></span><h3 id="dt"></h3><p id="dd"></p><p id="dk" style="font-size:14px"></p><div class="row"><div id="dlink"></div><div class="nav"><button id="dp" aria-label="Previous project">←</button><button id="dn" aria-label="Next project">→</button></div></div></div></dialog>
+
+<script>
+{
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const words=["Material passports","Reclaimed timber","Life cycle assessment","Urban mining","3D scanning","Design for disassembly","Waste diversion","Circular economy","Non-destructive testing","Construction automation"];
+document.getElementById('tape').innerHTML=[...words,...words].map(w=>`<span>${w}</span>`).join('');
+
+const P=[
+ {t:"CIRVN",s:"live",img:"cirvn",url:"https://cirvn.com",d:"Circular Value Network: a platform for planning construction waste diversion in Canada. Teams find facilities that accept their materials, compare recovery options against cost, labour and project constraints, and build diversion reports.",k:"Web platform · construction waste diversion"},
+ {t:"Divertli",s:"live",img:"divertli",url:"https://divertli.com",d:"A construction material recovery service. Contractors describe material they need to move, discover recycling and reuse facilities across Canada with what each accepts, compare options against the cost of landfill, and keep proof of where materials went.",k:"ConTech and cleantech venture"},
+ {t:"Canada Research Funding Explorer",s:"live",img:"funding",url:"https://canadianfundinghub.com",d:"A public-transparency dashboard of awards from four federal research funders (SSHRC, NSERC, CIHR and NRC), built from open-government data. Explore funding by agency, program, research area, province and institution, and see how themes shift over time.",k:"Data dashboard · open government data"},
+ {t:"My Waste Guide",s:"proto",img:"mywaste",d:"Building-specific sorting guidance for residents and building teams, with AI-supported recommendations, service updates, waste-reduction programs and rewards that boost participation and reduce contamination.",k:"Web and mobile app · waste sorting"},
+ {t:"CiteEcho Idea Registry",s:"proto",img:"citeecho",d:"A versioned graph of structured research ideas. Explore developing thoughts, examine claims, link related concepts and track how reasoning evolves over time.",k:"Prototype · research tools"},
+ {t:"Basketful",s:"proto",img:"gift",d:"A side project for Kitchener–Waterloo: answer a few questions about the person and the occasion, and it assembles a personal gift basket from local makers that you can then edit.",k:"Side project · local commerce"},
+ {t:"Dynamic Material Passport",s:"partner",d:"NRC-funded platform for digital material passports: project records, uploaded evidence (IFC models, EPDs, technical sheets), schema mapping across environmental, economic, circularity and trace data, completeness scoring, and lifecycle tracking by QR or NFC.",k:"Research platform · National Research Council of Canada",n:"Partner project, shared on request"},
+ {t:"Reclaimed material scanning",s:"partner",img:"scanner",d:"Applying 3D scanning, digital imaging and non-destructive testing to reclaimed building elements for condition assessment, documentation and reuse.",k:"Research · computer vision and NDT"}
+];
+const L={live:["Live","b-live"],proto:["Prototype","b-proto"],partner:["Partner research","b-partner"]};
+const F=[["all","All"],["live","Live"],["proto","Prototypes"],["partner","Partner research"]];
+let cur='all',shown=[];
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+chips.innerHTML=F.map(([k,t])=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${t}<b>${k==='all'?P.length:P.filter(p=>p.s===k).length}</b></button>`).join('');
+const shot=p=>p.img?`<img src="img/${p.img}.webp" alt="Screenshot of ${esc(p.t)}">`:`<div class="ph">${esc(p.n||'Screenshot to come')}</div>`;
+const render=()=>{shown=P.filter(p=>cur==='all'||p.s===cur);grid.innerHTML=shown.map((p,i)=>`<button class="card" data-i="${i}"><div class="shot"><div class="bar"><i></i><i></i><i></i></div>${shot(p)}</div><div class="body"><span class="badge ${L[p.s][1]}">${L[p.s][0]}</span><h3>${esc(p.t)}</h3><p>${esc(p.d.length>150?p.d.slice(0,p.d.lastIndexOf(' ',145))+'…':p.d)}</p><span class="k">${esc(p.k)}</span></div></button>`).join('')};
+render();
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.f;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+
+const dlg=document.getElementById('dlg');let di=0;
+const openP=i=>{di=(i+shown.length)%shown.length;const p=shown[di];
+ document.getElementById('dimg').innerHTML=p.img?`<img src="img/${p.img}.webp" alt="Screenshot of ${esc(p.t)}">`:`<div class="ph">${esc(p.n||'')}</div>`;
+ document.getElementById('dbadge').innerHTML=`<span class="badge ${L[p.s][1]}" style="${p.s==='live'?'color:#c2391f':p.s==='proto'?'color:#1f6f99':''}">${L[p.s][0]}</span>`;
+ document.getElementById('dt').textContent=p.t;document.getElementById('dd').textContent=p.d;document.getElementById('dk').textContent=p.k;
+ document.getElementById('dlink').innerHTML=p.url?`<a class="btn p" href="${esc(p.url)}" target="_blank" rel="noopener">Open ${esc(new URL(p.url).hostname)} ↗</a>`:`<span style="color:var(--mute);font-size:14px">${p.s==='partner'?'Details shared on request':'Prototype in development, screenshot shown'}</span>`;
+ if(!dlg.open)dlg.showModal()};
+grid.addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openP(+c.dataset.i)});
+document.getElementById('dx').onclick=()=>dlg.close();
+document.getElementById('dp').onclick=()=>openP(di-1);document.getElementById('dn').onclick=()=>openP(di+1);
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')openP(di-1);if(e.key==='ArrowRight')openP(di+1)});
+
+const T=[
+ ["Material passports","Digital records that follow building products through design, use, recovery and reuse, so their history, condition and environmental data stay known. My current NRC-funded work builds dynamic passports that update across a product's life.",["Data schemas","QR and NFC tracking","Data governance","Standards alignment"]],
+ ["Reclaimed material logistics","The reverse logistics of salvaged materials: where they come from, how they are assessed and sorted, and how they reach their next project. Includes optimization of combined new and used resources in building projects.",["Reverse logistics","Optimization (IBM CPLEX)","Facility networks","Waste infrastructure planning"]],
+ ["3D imaging and testing","Using 3D scanning, computer vision and destructive and non-destructive testing to judge whether a recovered element is fit for reuse, and to capture its dimensions digitally.",["3D scanning","Ultrasonic pulse velocity","Rebound hammer","Compression and tensile testing"]],
+ ["Life cycle assessment","LCA and life cycle costing across multiple use cycles, with Monte Carlo simulation to make variability in environmental results visible to decision-makers.",["Multi-cycle LCA","LCC","Monte Carlo simulation","Mass timber and precast"]],
+ ["Digital construction","BIM and automation that connect design models with material data, including Revit models driven and queried with Dynamo, and contributions to the Canadian Robotics Roadmap.",["Revit","Dynamo","BIM","Robotics and automation"]],
+ ["Engineering education","Inclusive engineering education and outreach across more than 60 schools, with a focus on equity, diversity, inclusion and accessibility, alongside teaching and student mentorship.",["Outreach","EDIA","Mentorship","Student research"]]
+];
+const tabs=document.getElementById('tabs'),panel=document.getElementById('panel');
+tabs.innerHTML=T.map((t,i)=>`<button role="tab" id="tab${i}" aria-selected="${i===0}" tabindex="${i===0?0:-1}">${t[0]}<span>→</span></button>`).join('');
+const showT=i=>{tabs.querySelectorAll('button').forEach((b,j)=>{b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1});const t=T[i];panel.innerHTML=`<h3>${t[0]}</h3><p>${t[1]}</p><ul>${t[2].map(x=>`<li>${x}</li>`).join('')}</ul>`};
+showT(0);
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showT([...tabs.children].indexOf(b))});
+tabs.addEventListener('keydown',e=>{const i=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowDown'||e.key==='ArrowRight'){e.preventDefault();showT((i+1)%T.length);tabs.children[(i+1)%T.length].focus()}if(e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();const j=(i-1+T.length)%T.length;showT(j);tabs.children[j].focus()}});
+
+const kit=["PMP","Revit","Dynamo","AutoCAD","IBM CPLEX","Advanced Excel","3D scanning","UPV testing","Monte Carlo","Replit","Lovable"];
+document.getElementById('kit').innerHTML=kit.map((k,i)=>`<span class="${i===0?'h':''}">${k}</span>`).join('');
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const st=document.getElementById('stage');
+if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+ const img=st.querySelector('.arch'),d2=st.querySelector('.disc2');
+ document.querySelector('.hero').addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;img.style.transform=`translate(${x*8}px,${y*6}px)`;d2.style.transform=`translate(${x*30}px,${y*24}px)`});
+}
+}
+</script>
+</body>
+</html>
